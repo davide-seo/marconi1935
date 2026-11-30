@@ -144,3 +144,5 @@ html, body { overflow-x: clip; } #casa { overflow-x: clip; } #casa .muro { overf
 @media (max-width: 639px) { header .lingue { gap: 8px; } header .lingue a { min-width: 56px; font-size: 18px; justify-content: flex-start; } }
 
 @media (max-width: 639px) { footer.footer.closing { padding-bottom: calc(92px + env(safe-area-inset-bottom)) !important; } }
+
+.annot, .camere h3, .domande h3 { font-size: 20px !important; line-height: 28px !important; }
